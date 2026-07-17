@@ -1,18 +1,411 @@
-# 💫 About Me:
-🔭 I’m currently working on AI-powered applications, IT Support solutions, and modern Web Development projects.<br><br>🤝 I’m looking to collaborate on Open Source, AI, Automation, and Full-Stack Web Development projects.<br><br>💡 I’m looking for help with Advanced Python, AI Agents, Cloud Computing, and System Design.<br><br>🌱 I’m currently learning Python, JavaScript, React, Node.js, AI Engineering, and Prompt Engineering.<br><br>💬 Ask me about IT Support, Windows Administration, Computer Hardware, AI Tools, GitHub, and Web Development.<br><br>⚡ Fun fact: I enjoy turning ideas into real-world solutions through technology, continuous learning, and hands-on projects.
+# 🚀 ULTIMATE GITHUB README PROMPT (Premium • Animated • Recruiter Level)
 
+Rewrite my entire GitHub Profile README from scratch and transform it into one of the best GitHub profiles.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Zeeshan Hyder) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_zshanhyder_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Zeeshan Hyder) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@hyderthegreat) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zshanhyder2@gmail.com) 
+## Objective
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![ReScript](https://img.shields.io/badge/rescript-%2314162c?style=for-the-badge&logo=rescript&logoColor=e34c4c) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=Codeberg&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Filament](https://img.shields.io/badge/Filament-FFAA00?style=for-the-badge&logoColor=%23000000) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Windicss](https://img.shields.io/badge/windicss-48B0F1.svg?style=for-the-badge&logo=windi-css&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Xamarin](https://img.shields.io/badge/Xamarin-3199DC?style=for-the-badge&logo=xamarin&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=Apache%20Flink&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Arango DB](https://img.shields.io/badge/ArangoDB-DDE072?style=for-the-badge&logo=arangodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Mercurial](https://img.shields.io/badge/mercurial-999999.svg?style=for-the-badge&logo=mercurial&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ZshanHyder&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ZshanHyder&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ZshanHyder&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Create a premium, elegant, modern, animated, recruiter-friendly GitHub profile that looks like a Senior AI Engineer's portfolio.
+
+The README must be clean, responsive, professional, and visually attractive.
+
+Do NOT use placeholders.
+
+Use my real information.
+
+Name:
+**Zeeshan Hyder**
+
+GitHub Username:
+**ZshanHyder**
 
 ---
-[![](https://komarev.com/ghpvc/?username=ZshanHyder&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 🎨 Design Style
+
+Use
+
+• Gradient Colors
+• Glassmorphism Feel
+• Modern Layout
+• Premium Typography
+• Beautiful Icons
+• Smooth Animations
+• Responsive Design
+• GitHub Dark & Light Compatible
+
+No clutter.
+
+No duplicate sections.
+
+No unnecessary badges.
+
+---
+
+# 🌈 Hero Section
+
+Create a stunning animated header.
+
+Include
+
+• Capsule Render Animated Banner
+• Animated Waving Hand
+• My Name in Large Text
+• Professional Subtitle
+
+Subtitle
+
+AI Engineer
+Python Developer
+Full Stack Web Developer
+IT Support Specialist
+Open Source Contributor
+
+---
+
+# ⌨ Animated Typing
+
+Use Readme Typing SVG.
+
+Rotate
+
+🤖 AI Engineer
+
+🐍 Python Developer
+
+🌐 Full Stack Developer
+
+⚡ Prompt Engineer
+
+💻 Windows Administrator
+
+🚀 Open Source Enthusiast
+
+🌱 Continuous Learner
+
+---
+
+# 👨‍💻 Developer GIF
+
+Place an attractive coding GIF beside the hero section.
+
+Use a premium developer animation.
+
+---
+
+# 👋 About Me
+
+Create beautiful cards.
+
+Keep everything short.
+
+Mention
+
+• AI & Python Learner
+
+• Full Stack Web Developer
+
+• Windows Administration
+
+• IT Support
+
+• Networking
+
+• Computer Hardware
+
+• Prompt Engineering
+
+• Open Source
+
+---
+
+# 📚 Currently Learning
+
+Create beautiful badges.
+
+Python
+
+JavaScript
+
+React
+
+Node.js
+
+Git
+
+GitHub
+
+MongoDB
+
+AI Engineering
+
+Prompt Engineering
+
+---
+
+# 🛠 Tech Stack
+
+Use Devicon Logos.
+
+Organize professionally.
+
+Programming
+
+Python
+
+JavaScript
+
+C++
+
+HTML
+
+CSS
+
+Frontend
+
+HTML
+
+CSS
+
+Bootstrap
+
+React
+
+Backend
+
+Node.js
+
+Express
+
+Database
+
+MongoDB
+
+MySQL
+
+SQLite
+
+Tools
+
+Git
+
+GitHub
+
+VS Code
+
+Canva
+
+Figma
+
+Netlify
+
+Vercel
+
+Windows
+
+PowerShell
+
+Cloud
+
+Firebase
+
+Cloudflare
+
+Remove fake technologies.
+
+Remove technologies I never use.
+
+---
+
+# 📈 Skills
+
+Create animated progress bars.
+
+Python
+
+JavaScript
+
+React
+
+Node.js
+
+Git
+
+HTML
+
+CSS
+
+---
+
+# 🏆 Certifications
+
+Create beautiful certification cards.
+
+Include
+
+GitHub Workflow Mastery
+
+MongoDB
+
+AI Emergency Course
+
+Spoken English Course
+
+Do NOT use images.
+
+Make clickable cards.
+
+---
+
+# 🚀 Featured Projects
+
+Beautiful project cards.
+
+Hospital Management System
+
+Portfolio Website
+
+AI Applications
+
+Modern Web Apps
+
+Open Source Projects
+
+---
+
+# 📊 GitHub Analytics
+
+Use Premium Theme.
+
+Include
+
+GitHub Stats
+
+GitHub Streak
+
+Top Languages
+
+GitHub Trophy
+
+Contribution Graph
+
+Snake Contribution Animation
+
+Profile Summary Cards
+
+Visitor Counter
+
+Followers
+
+Stars
+
+Repositories
+
+---
+
+# 🌐 Connect With Me
+
+Beautiful animated badges.
+
+LinkedIn
+
+GitHub
+
+Facebook
+
+Instagram
+
+TikTok
+
+Email
+
+---
+
+# 💬 Random Developer Quote
+
+Add Random Dev Quote API.
+
+---
+
+# 💡 Fun Facts
+
+Beautiful cards.
+
+Technology Lover
+
+Problem Solver
+
+Always Learning
+
+Love AI
+
+Love Building Projects
+
+---
+
+# 🐍 Snake Animation
+
+Add animated contribution snake.
+
+---
+
+# 🎯 Extras
+
+Add
+
+Profile Views Counter
+
+GitHub Followers
+
+GitHub Stars
+
+GitHub Achievements
+
+Shields.io Badges
+
+Hover Friendly Layout
+
+Modern Cards
+
+Gradient Dividers
+
+---
+
+# 🌊 Footer
+
+Animated Wave Footer.
+
+Gradient.
+
+Professional.
+
+Write
+
+⭐ Thanks for visiting my GitHub Profile.
+
+Let's build amazing things together.
+
+---
+
+# Important Rules
+
+No placeholders.
+
+No fake skills.
+
+No duplicate badges.
+
+No broken links.
+
+Professional English.
+
+Premium spacing.
+
+Beautiful Markdown.
+
+Recruiter Friendly.
+
+Optimized for GitHub.
+
+Ready to paste.
+
+Return ONLY one complete README.md.
