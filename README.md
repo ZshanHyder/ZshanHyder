@@ -125,29 +125,29 @@ Git & GitHub ████████████████░░░  80%
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=zeeshanhyder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=zeeshanhyder&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ZshanHyder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ZshanHyder&theme=tokyonight&hide_border=true" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeeshanhyder&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeeshanhyder&theme=tokyonight" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZshanHyder&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZshanHyder&theme=tokyonight" height="165"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=zeeshanhyder&theme=tokyonight&no-frame=true&row=1&column=7" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=ZshanHyder&theme=tokyonight&no-frame=true&row=1&column=7" width="100%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zeeshanhyder&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/zeeshanhyder/zeeshanhyder/output/github-contribution-grid-snake-dark.svg)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZshanHyder&theme=react-dark&hide_border=true&area=true&radius=16" width="100%"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=zeeshanhyder&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/zeeshanhyder?style=for-the-badge&color=2E9EF7&label=FOLLOWERS" />
-<img src="https://img.shields.io/github/stars/zeeshanhyder?style=for-the-badge&color=FFD700&label=STARS" />
+![Snake animation](https://raw.githubusercontent.com/ZshanHyder/ZshanHyder/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=ZshanHyder&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/ZshanHyder?style=for-the-badge&color=2E9EF7&label=FOLLOWERS" />
+<img src="https://img.shields.io/github/stars/ZshanHyder?style=for-the-badge&color=FFD700&label=STARS" />
 
 </div>
 
@@ -200,11 +200,11 @@ Actively contributing to and maintaining open source projects.
 
 <div align="center">
 
-<a href="https://linkedin.com/in/zeeshanhyder"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/zeeshanhyder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://facebook.com/zeeshanhyder"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://instagram.com/zeeshanhyder"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://tiktok.com/@zeeshanhyder"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+<a href="https://linkedin.com/in/ZshanHyder"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/ZshanHyder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://facebook.com/ZshanHyder"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://instagram.com/ZshanHyder"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://tiktok.com/@ZshanHyder"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 <a href="mailto:zeeshan.hyder@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
