@@ -1,411 +1,226 @@
-# 🚀 ULTIMATE GITHUB README PROMPT (Premium • Animated • Recruiter Level)
+<div align="center">
 
-Rewrite my entire GitHub Profile README from scratch and transform it into one of the best GitHub profiles.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8A2BE2&height=220&section=header&text=Zeeshan%20Hyder&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20•%20Python%20Developer%20•%20Full%20Stack%20Developer%20•%20IT%20Support%20Specialist&descAlignY=58&descSize=18" width="100%"/>
 
-## Objective
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=%F0%9F%A4%96+AI+Engineer;%F0%9F%90%8D+Python+Developer;%F0%9F%8C%90+Full+Stack+Web+Developer;%E2%9A%A1+Prompt+Engineer;%F0%9F%92%BB+IT+Support+Specialist;%F0%9F%9A%80+Open+Source+Enthusiast" alt="Typing SVG" />
 
-Create a premium, elegant, modern, animated, recruiter-friendly GitHub profile that looks like a Senior AI Engineer's portfolio.
+<img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.gif" width="380">
 
-The README must be clean, responsive, professional, and visually attractive.
+</div>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
+
+## 💡 About Me
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+- 🤖 Building intelligent apps with **AI & Python**
+- 🌐 Crafting modern interfaces with the **MERN stack**
+- 🖥️ Skilled in **IT Support & Windows Administration**
+- 🔧 Hands-on with **Hardware & Networking**
+- ⚡ Exploring **Prompt Engineering** daily
+- 🌱 Active **Open Source** contributor
+
+</td>
+<td width="50%" valign="top">
+
+- 🎯 **Goal:** Senior AI Engineer
+- 📍 Focus: AI Engineering · Full Stack Dev
+- 🧠 Mindset: Learn → Build → Ship
+- 🤝 Open to collaboration & freelance work
+- 📫 Reachable via email or LinkedIn
+- ⚙️ Comfortable across Windows & Linux
 
-Do NOT use placeholders.
+</td>
+</tr>
+</table>
 
-Use my real information.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
 
-Name:
-**Zeeshan Hyder**
+## 🧰 Tech Stack
 
-GitHub Username:
-**ZshanHyder**
+**Programming**
+<p>
+<img src="https://skillicons.dev/icons?i=python,javascript,cpp,html,css" />
+</p>
 
----
+**Frontend**
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+</p>
 
-# 🎨 Design Style
+**Backend**
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-Use
+**Database**
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" />
+</p>
 
-• Gradient Colors
-• Glassmorphism Feel
-• Modern Layout
-• Premium Typography
-• Beautiful Icons
-• Smooth Animations
-• Responsive Design
-• GitHub Dark & Light Compatible
+**Cloud**
+<p>
+<img src="https://skillicons.dev/icons?i=firebase,cloudflare" />
+</p>
 
-No clutter.
+**Tools**
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,netlify,vercel" />
+</p>
 
-No duplicate sections.
+**Operating Systems**
+<p>
+<img src="https://skillicons.dev/icons?i=windows,linux,powershell" />
+</p>
 
-No unnecessary badges.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
 
----
+## 📊 Skill Proficiency
 
-# 🌈 Hero Section
+```text
+Python       ███████████████░░░░  75%
+JavaScript   ████████████░░░░░░░  60%
+React        ██████████░░░░░░░░░  50%
+Node.js      ██████████░░░░░░░░░  50%
+Git & GitHub ████████████████░░░  80%
+```
 
-Create a stunning animated header.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
 
-Include
+## 🏆 Certifications
 
-• Capsule Render Animated Banner
-• Animated Waving Hand
-• My Name in Large Text
-• Professional Subtitle
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://cdn-icons-png.flaticon.com/512/1042/1042339.png" width="45"/><br>
+<b>GitHub Workflow<br>Mastery</b><br>
+<a href="#">🔗 View Certificate</a>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968342.png" width="45"/><br>
+<b>MongoDB</b><br>
+<a href="#">🔗 View Certificate</a>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn-icons-png.flaticon.com/512/8637/8637099.png" width="45"/><br>
+<b>AI Emergency<br>Course</b><br>
+<a href="#">🔗 View Certificate</a>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn-icons-png.flaticon.com/512/3898/3898082.png" width="45"/><br>
+<b>Spoken English<br>Course</b><br>
+<a href="#">🔗 View Certificate</a>
+</td>
+</tr>
+</table>
 
-Subtitle
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
 
-AI Engineer
-Python Developer
-Full Stack Web Developer
-IT Support Specialist
-Open Source Contributor
+## 📈 GitHub Analytics
 
----
+<div align="center">
 
-# ⌨ Animated Typing
+<img src="https://github-readme-stats.vercel.app/api?username=zeeshanhyder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=zeeshanhyder&theme=tokyonight&hide_border=true" height="165"/>
 
-Use Readme Typing SVG.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeeshanhyder&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeeshanhyder&theme=tokyonight" height="165"/>
 
-Rotate
+<img src="https://github-profile-trophy.vercel.app/?username=zeeshanhyder&theme=tokyonight&no-frame=true&row=1&column=7" width="100%"/>
 
-🤖 AI Engineer
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zeeshanhyder&theme=tokyo-night&hide_border=true" width="100%"/>
 
-🐍 Python Developer
+</div>
 
-🌐 Full Stack Developer
+<div align="center">
 
-⚡ Prompt Engineer
+![Snake animation](https://raw.githubusercontent.com/zeeshanhyder/zeeshanhyder/output/github-contribution-grid-snake-dark.svg)
 
-💻 Windows Administrator
+</div>
 
-🚀 Open Source Enthusiast
+<div align="center">
 
-🌱 Continuous Learner
+<img src="https://komarev.com/ghpvc/?username=zeeshanhyder&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/zeeshanhyder?style=for-the-badge&color=2E9EF7&label=FOLLOWERS" />
+<img src="https://img.shields.io/github/stars/zeeshanhyder?style=for-the-badge&color=FFD700&label=STARS" />
 
----
+</div>
 
-# 👨‍💻 Developer GIF
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
 
-Place an attractive coding GIF beside the hero section.
+## 🚀 Projects
 
-Use a premium developer animation.
+<table>
+<tr>
+<td width="50%">
 
----
+### 🏥 Hospital Management System
+Full stack system for managing patient records, appointments, and staff workflows.
 
-# 👋 About Me
+</td>
+<td width="50%">
 
-Create beautiful cards.
+### 🎨 Portfolio Website
+Personal portfolio showcasing projects, skills, and experience.
 
-Keep everything short.
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-Mention
+### 🤖 AI Applications
+Python-based AI tools exploring automation and prompt-driven workflows.
 
-• AI & Python Learner
+</td>
+<td width="50%">
 
-• Full Stack Web Developer
+### 🌐 Modern Web Apps
+React and Node.js powered applications with clean, responsive UI.
 
-• Windows Administration
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
-• IT Support
+### 🌱 Open Source Contributions
+Actively contributing to and maintaining open source projects.
 
-• Networking
+</td>
+</tr>
+</table>
 
-• Computer Hardware
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
 
-• Prompt Engineering
+## 🌐 Connect With Me
 
-• Open Source
+<div align="center">
 
----
+<a href="https://linkedin.com/in/zeeshanhyder"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/zeeshanhyder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://facebook.com/zeeshanhyder"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://instagram.com/zeeshanhyder"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://tiktok.com/@zeeshanhyder"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+<a href="mailto:zeeshan.hyder@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-# 📚 Currently Learning
+</div>
 
-Create beautiful badges.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8A2BE2&height=3&width=100%" width="100%"/>
 
-Python
+<div align="center">
 
-JavaScript
+### 💬 Quote of the Day
 
-React
+![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-Node.js
+</div>
 
-Git
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:2E9EF7&height=150&section=footer" width="100%"/>
 
-GitHub
-
-MongoDB
-
-AI Engineering
-
-Prompt Engineering
-
----
-
-# 🛠 Tech Stack
-
-Use Devicon Logos.
-
-Organize professionally.
-
-Programming
-
-Python
-
-JavaScript
-
-C++
-
-HTML
-
-CSS
-
-Frontend
-
-HTML
-
-CSS
-
-Bootstrap
-
-React
-
-Backend
-
-Node.js
-
-Express
-
-Database
-
-MongoDB
-
-MySQL
-
-SQLite
-
-Tools
-
-Git
-
-GitHub
-
-VS Code
-
-Canva
-
-Figma
-
-Netlify
-
-Vercel
-
-Windows
-
-PowerShell
-
-Cloud
-
-Firebase
-
-Cloudflare
-
-Remove fake technologies.
-
-Remove technologies I never use.
-
----
-
-# 📈 Skills
-
-Create animated progress bars.
-
-Python
-
-JavaScript
-
-React
-
-Node.js
-
-Git
-
-HTML
-
-CSS
-
----
-
-# 🏆 Certifications
-
-Create beautiful certification cards.
-
-Include
-
-GitHub Workflow Mastery
-
-MongoDB
-
-AI Emergency Course
-
-Spoken English Course
-
-Do NOT use images.
-
-Make clickable cards.
-
----
-
-# 🚀 Featured Projects
-
-Beautiful project cards.
-
-Hospital Management System
-
-Portfolio Website
-
-AI Applications
-
-Modern Web Apps
-
-Open Source Projects
-
----
-
-# 📊 GitHub Analytics
-
-Use Premium Theme.
-
-Include
-
-GitHub Stats
-
-GitHub Streak
-
-Top Languages
-
-GitHub Trophy
-
-Contribution Graph
-
-Snake Contribution Animation
-
-Profile Summary Cards
-
-Visitor Counter
-
-Followers
-
-Stars
-
-Repositories
-
----
-
-# 🌐 Connect With Me
-
-Beautiful animated badges.
-
-LinkedIn
-
-GitHub
-
-Facebook
-
-Instagram
-
-TikTok
-
-Email
-
----
-
-# 💬 Random Developer Quote
-
-Add Random Dev Quote API.
-
----
-
-# 💡 Fun Facts
-
-Beautiful cards.
-
-Technology Lover
-
-Problem Solver
-
-Always Learning
-
-Love AI
-
-Love Building Projects
-
----
-
-# 🐍 Snake Animation
-
-Add animated contribution snake.
-
----
-
-# 🎯 Extras
-
-Add
-
-Profile Views Counter
-
-GitHub Followers
-
-GitHub Stars
-
-GitHub Achievements
-
-Shields.io Badges
-
-Hover Friendly Layout
-
-Modern Cards
-
-Gradient Dividers
-
----
-
-# 🌊 Footer
-
-Animated Wave Footer.
-
-Gradient.
-
-Professional.
-
-Write
-
-⭐ Thanks for visiting my GitHub Profile.
-
-Let's build amazing things together.
-
----
-
-# Important Rules
-
-No placeholders.
-
-No fake skills.
-
-No duplicate badges.
-
-No broken links.
-
-Professional English.
-
-Premium spacing.
-
-Beautiful Markdown.
-
-Recruiter Friendly.
-
-Optimized for GitHub.
-
-Ready to paste.
-
-Return ONLY one complete README.md.
+<div align="center">
+<b>⭐️ Thanks for visiting — let's build something great together! ⭐️</b>
+</div>
